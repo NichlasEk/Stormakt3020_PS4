@@ -1,0 +1,7 @@
+/build/
+/deps/
+/game/bin/
+/game/obj/
+/assets/stormakt3020/
+/dist/*
+!/dist/*.pkg.sha256
